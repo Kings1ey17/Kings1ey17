@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <img src="./assets/light.svg" width="100%" alt="Kingsley Liu — Quantitative Finance. Seventeen simulated paths flow into the handwritten characters 十七, meaning seventeen.">
+  <img src="./assets/light.svg" width="100%" alt="Kingsley Liu — Finance. Seventeen simulated paths flow into the handwritten characters 十七, meaning seventeen.">
 </picture>
 
 **UBC** &ensp;|&ensp; Commerce &ensp;|&ensp; Vancouver
